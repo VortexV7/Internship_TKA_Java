@@ -1,1 +1,9 @@
 *.pdf
+
+# Maven / Java build output
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
