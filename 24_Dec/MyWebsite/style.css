@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 { color: #1e3a8a; }
+h2 { color: #1e40af; border-bottom: 2px solid #dbeafe; padding-bottom: 5px; }
+
+a { color: #2563eb; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Navigation bar */
+nav {
+  background: #1e3a8a;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  font-weight: bold;
+}
+nav a:hover { color: #93c5fd; text-decoration: none; }
+
+/* iframe box */
+iframe {
+  width: 100%;
+  height: 420px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+}
+
+/* Social footer */
+.social {
+  text-align: center;
+  margin-top: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+.social a {
+  font-size: 32px;
+  margin: 0 12px;
+  text-decoration: none;
+}
+
+/* Table */
+table {
+  border-collapse: collapse;
+  background: white;
+  margin: 10px 0;
+}
+th { background: #1e3a8a; color: white; }
+th, td { padding: 8px 15px; border: 1px solid #cbd5e1; }
+
+/* Form */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+}
+input[type="radio"], input[type="checkbox"] { width: auto; }
+input[type="submit"], input[type="reset"] {
+  width: auto;
+  padding: 8px 20px;
+  margin-right: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+input[type="submit"] { background: #2563eb; color: white; border: none; }
+input[type="reset"]  { background: #e5e7eb; border: none; }
